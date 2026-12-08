@@ -1,0 +1,17 @@
+{
+	"name": "p_azuresqlls",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "avdbankingserverpooja.database.windows.net",
+			"database": "avdbankingdbpooja",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "avd",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEE4NkNBQTQ3LTQzQUEtNDc1QS1BQ0Q5LThFREFFRjAxMEY0Q185YmE5MzQ0NC03Zjg2LTQ1NWItODNmOC04YjkzMjc1N2I1OTEiDQp9"
+		}
+	}
+}

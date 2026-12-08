@@ -1,0 +1,13 @@
+{
+	"name": "ds_banking_sql_p",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "p_azuresqlls",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
